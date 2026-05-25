@@ -35,12 +35,16 @@ export default function ViewerCanvas({ scene }: Props) {
 
         <View track={left}>
           <Suspense fallback={null}>
+            <ambientLight intensity={1.2} />
+            <directionalLight position={[5, 5, 5]} />
             <Scene scene={scene} wireframe />
           </Suspense>
         </View>
 
         <View track={right}>
           <Suspense fallback={null}>
+            <ambientLight intensity={1.2} />
+            <directionalLight position={[5, 5, 5]} />
             <Scene scene={scene} />
           </Suspense>
         </View>
